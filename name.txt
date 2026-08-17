@@ -1,0 +1,30 @@
+import java.util.*;
+class Main{
+public static void main(String[]a){
+Scanner sc=new Scanner(System.in);
+String n=s.next().toUpperCase();
+int m=s.nextInt();
+for(int r=0;r<m;r++){
+for(char c:n.toCharArray()){
+for(int i=0;i<m;i++)
+System.out.print(letter(c,r,i,m)?"*":" ");
+System.out.print(" ");
+}
+System.out.println();
+}
+}
+static Boolean letter(char c,int r,int i,int m){
+int d=m/2;
+return c=='A'&&(r==0|r==d|i==0|i==m-1)||
+       c=='B'&&(i==0|r==0|r==d|r==m-1|i==m-1)||
+        c=='D'&&(i==0|r==0|r==m-1|i==m-1)||
+       c=='H'&&(i==0|i==m-1|r==d)||
+        c=='I'&&(r==0|r==m-1|i==d)||
+        c=='N'&&(i==0|i==m-1|i==r)||
+        c=='U'&&(i==0|i==m-1|r==m-1);
+}
+}
+          
+          
+          
+          
